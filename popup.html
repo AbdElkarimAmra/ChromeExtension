@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body { font-family: Arial, sans-serif; width: 600px; padding: 10px; display: flex; flex-direction: row; height: 80px; gap: 8px; }
+      input { width: 100%; padding: 6px; }
+      button { margin: 0; width: 100%; padding: 8px; }
+      #addBtn { width: 100%; height: 100%;}
+      #addCurrentBtn { width: 100%; height: 100%; }
+      #disable1hBtn { width: 100%; height: 100%; }
+      #disableTodayBtn { width: 100%; height: 100%; }
+      .webRegistry { 
+        flex-direction: row;
+        display: flex;
+     }
+      .webRegistryButtons { 
+        flex-direction: column;
+        display: flex;
+        width: 50%;
+     }
+     #domainInput {
+      width: 50%;
+     }
+
+     .Reminders {
+      flex-direction: row;
+      display: flex;
+     }
+     
+     .disableButtons {
+      flex-direction: column;
+      display: flex;
+     }
+
+
+    </style>
+  </head>
+  <body>
+
+    <div class="webRegistry">
+            <h4>Focus Sites</h3>
+
+    <input id="domainInput" placeholder="e.g. canvas.instructure.com" />
+    
+    <div class="webRegistryButtons">   
+        <button id="addBtn">Add</button>
+    
+         <button id="addCurrentBtn">Add current site</button>
+    </div>
+    </div>
+    
+
+    <!-- <hr />
+        <h4>Snooze</h4>
+        <input id="snoozeInput" type="number" min="1" max="240" placeholder="Minutes (default 7)" />
+        <button id="snoozeBtn">Snooze</button>
+        <button id="clearSnoozeBtn">Clear snooze</button>
+        <p id="snoozeStatus" style="font-size:12px; opacity:0.8;"></p>
+    <ul id="list"></ul> -->
+
+    <div class="Reminders">
+        <h4 style="margin-right: 1.33em;">Reminders</h4>
+        
+        <button id="clearDisabledBtn" style="flex:1;">Re-enable now</button>
+
+        <div class="disableButtons">
+        <button id="disable1hBtn">Disable 1 hour</button>
+        <button id="disableTodayBtn">Disable today</button>
+        </div>
+
+    </div>
+
+
+
+    <script src="popup.js"></script>
+  </body>
+</html>
